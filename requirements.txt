@@ -1,0 +1,10 @@
+llama-index-core>=0.14.0
+llama-index-llms-google-genai
+llama-index-embeddings-google-genai
+llama-index-readers-web
+requests>=2.32.0
+tavily-python
+pydantic>=2.10.0
+python-dotenv>=1.0.0
+
+gradio>=4.0.0

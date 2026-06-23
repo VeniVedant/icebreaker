@@ -1,0 +1,79 @@
+{
+    "public_identifier": "jane-doe-mock",
+    "profile_pic_url": "https://example.com/mock-profile.jpg",
+    "background_cover_image_url": null,
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "full_name": "Jane Doe",
+    "follower_count": 1205,
+    "occupation": "Senior Software Engineer at TechCorp",
+    "headline": "Software Engineer | AI Enthusiast | Open Source Contributor",
+    "summary": "Passionate software engineer with over 8 years of experience building scalable applications. Expert in Python, cloud architecture, and AI integration. Always eager to learn new technologies and contribute to the community.",
+    "country": "US",
+    "country_full_name": "United States of America",
+    "city": "San Francisco",
+    "state": "California",
+    "experiences": [
+        {
+            "starts_at": {
+                "day": 1,
+                "month": 5,
+                "year": 2020
+            },
+            "ends_at": null,
+            "company": "TechCorp",
+            "company_linkedin_profile_url": "https://www.linkedin.com/company/techcorp",
+            "title": "Senior Software Engineer",
+            "description": "Leading the development of AI-driven tools for enterprise customers. Spearheaded the migration to microservices, improving system performance by 40%.",
+            "location": "San Francisco, California, United States",
+            "logo_url": "https://example.com/techcorp-logo.png"
+        },
+        {
+            "starts_at": {
+                "day": 1,
+                "month": 6,
+                "year": 2016
+            },
+            "ends_at": {
+                "day": 30,
+                "month": 4,
+                "year": 2020
+            },
+            "company": "Innovate LLC",
+            "company_linkedin_profile_url": "https://www.linkedin.com/company/innovate-llc",
+            "title": "Software Developer",
+            "description": "Developed backend APIs using Django and PostgreSQL. Collaborated with cross-functional teams to deliver 5 major product features.",
+            "location": "New York, New York, United States",
+            "logo_url": "https://example.com/innovate-logo.png"
+        }
+    ],
+    "education": [
+        {
+            "starts_at": {
+                "day": 1,
+                "month": 9,
+                "year": 2012
+            },
+            "ends_at": {
+                "day": 30,
+                "month": 5,
+                "year": 2016
+            },
+            "field_of_study": "Computer Science",
+            "degree_name": "Bachelor of Science",
+            "school": "University of Technology",
+            "school_linkedin_profile_url": "https://www.linkedin.com/school/university-of-technology",
+            "description": "Graduated with honors. President of the Computer Science Club.",
+            "logo_url": "https://example.com/uot-logo.png",
+            "grade": "3.8 GPA"
+        }
+    ],
+    "skills": [
+        "Python",
+        "JavaScript",
+        "Docker",
+        "Machine Learning",
+        "System Architecture",
+        "AWS"
+    ]
+}
